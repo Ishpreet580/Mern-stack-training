@@ -1,21 +1,29 @@
-MERN STACK INDUSTRIAL TRAINING DAILY DIARY – 2026
+# MERN Stack Industrial Training Daily Diary – 2026
 
-Training Duration: 22 June 2026 – 31 July 2026
+
+**Training Duration:** 22 June 2026 – 31 July 2026  
+**Training Domain:** Full Stack Web Development  
+**Technology:** MongoDB, Express.js, React.js and Node.js  
+**Project Title:** Library Management System
 Training Domain: Full Stack Web Development
 Technology: MongoDB, Express.js, React.js and Node.js
 Project Title: Library Management System
 
-PART 1: MERN STACK DEVELOPMENT
+## Part 1: Mern Stack Development
 
-Day 1
+
+### Day 1
+
 
 22 June 2026
 
-Introduction to Web Development and MERN Stack
+#### Introduction to Web Development and MERN Stack
+
 
 On the first day of the training program, we were introduced to web development and the basic concepts of frontend and backend development. We learned how websites work and how different technologies are used to create modern web applications.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand the basics of web development.
 2. Learn frontend and backend development.
@@ -73,7 +81,8 @@ MERN is a full-stack JavaScript technology stack consisting of:
 
 We explored different websites and identified their frontend and backend components. We also studied how a browser communicates with a server.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Google Chrome, Visual Studio Code, Node.js.
 
@@ -85,15 +94,18 @@ The first day provided an introduction to web development and helped us understa
 
 ---
 
-Day 2
+### Day 2
+
 
 23 June 2026
 
-HTML Fundamentals and Web Page Structure
+#### HTML Fundamentals and Web Page Structure
+
 
 On the second day, we learned HTML and its importance in creating the structure of web pages.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand HTML.
 2. Learn HTML document structure.
@@ -109,22 +121,23 @@ HTML stands for HyperText Markup Language. It is used to define the structure an
 
 An HTML document generally contains:
 
-- "<!DOCTYPE html>" – Defines the HTML version.
-- "<html>" – Root element.
-- "<head>" – Contains metadata.
-- "<title>" – Defines the page title.
-- "<body>" – Contains visible webpage content.
+- `<!DOCTYPE html>` – Defines the HTML version.
+- `<html>` – Root element.
+- `<head>` – Contains metadata.
+- `<title>` – Defines the page title.
+- `<body>` – Contains visible webpage content.
 
 3. Common HTML Tags
 
-Tag| Purpose
-"<h1>" to "<h6>"| Headings
-"<p>"| Paragraph
-"<br>"| Line break
-"<a>"| Hyperlink
-"<img>"| Image
-"<div>"| Container
-"<span>"| Inline container
+| Tag | Purpose |
+|---|---|
+| `<h1>` to `<h6>` | Headings |
+| `<p>` | Paragraph |
+| `<br>` | Line break |
+| `<a>` | Hyperlink |
+| `<img>` | Image |
+| `<div>` | Container |
+| `<span>` | Inline container |
 
 4. HTML Attributes
 
@@ -132,21 +145,22 @@ Attributes provide additional information about HTML elements.
 
 Examples:
 
-- "href"
-- "src"
-- "alt"
-- "id"
-- "class"
+- `href`
+- `src`
+- `alt`
+- `id`
+- `class`
 
 5. Practical Activity
 
 We created a basic HTML webpage containing headings, paragraphs, images, and hyperlinks. We also learned how to open HTML files in a web browser.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, Google Chrome.
 
-Commands/Practice: Created an "index.html" file and practiced HTML tags and attributes.
+Commands/Practice: Created an `index.html` file and practiced HTML tags and attributes.
 
 6. Conclusion
 
@@ -154,15 +168,18 @@ We learned the basic structure of HTML and understood how it is used to create t
 
 ---
 
-Day 3
+### Day 3
+
 
 24 June 2026
 
-HTML Forms, Tables and Semantic Elements
+#### HTML Forms, Tables and Semantic Elements
+
 
 On the third day, we studied HTML forms, tables, lists, and semantic elements. These elements help organize website content and collect information from users.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Learn HTML forms.
 2. Understand input elements.
@@ -176,12 +193,12 @@ HTML forms are used to collect information from users.
 
 Common form elements include:
 
-- "<form>"
-- "<input>"
-- "<label>"
-- "<textarea>"
-- "<select>"
-- "<button>"
+- `<form>`
+- `<input>`
+- `<label>`
+- `<textarea>`
+- `<select>`
+- `<button>`
 
 2. HTML Input Types
 
@@ -202,18 +219,18 @@ Tables are used to display information in rows and columns.
 
 Important tags:
 
-- "<table>"
-- "<tr>"
-- "<th>"
-- "<td>"
+- `<table>`
+- `<tr>`
+- `<th>`
+- `<td>`
 
 4. HTML Lists
 
 There are three main types of lists:
 
-- Ordered List – "<ol>"
-- Unordered List – "<ul>"
-- Description List – "<dl>"
+- Ordered List – `<ol>`
+- Unordered List – `<ul>`
+- Description List – `<dl>`
 
 5. Semantic HTML
 
@@ -221,18 +238,19 @@ Semantic elements describe the purpose of webpage content.
 
 Examples:
 
-- "<header>"
-- "<nav>"
-- "<main>"
-- "<section>"
-- "<article>"
-- "<footer>"
+- `<header>`
+- `<nav>`
+- `<main>`
+- `<section>`
+- `<article>`
+- `<footer>`
 
 6. Practical Activity
 
 We created a registration form containing name, email, password, and submit fields. We also created a table displaying sample information.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, Google Chrome.
 
@@ -244,15 +262,18 @@ The session helped us understand how HTML forms collect information and how sema
 
 ---
 
-Day 4
+### Day 4
+
 
 25 June 2026
 
-Introduction to CSS and Styling Web Pages
+#### Introduction to CSS and Styling Web Pages
+
 
 On the fourth day, we learned CSS and its importance in designing attractive and user-friendly websites.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand CSS.
 2. Learn different types of CSS.
@@ -268,9 +289,9 @@ CSS stands for Cascading Style Sheets. It is used to style HTML elements and con
 
 A. Inline CSS: CSS written directly inside an HTML element.
 
-B. Internal CSS: CSS written inside the "<style>" tag.
+B. Internal CSS: CSS written inside the `<style>` tag.
 
-C. External CSS: CSS written in a separate ".css" file.
+C. External CSS: CSS written in a separate `.css` file.
 
 3. CSS Selectors
 
@@ -284,24 +305,25 @@ Common selectors include:
 
 4. Important CSS Properties
 
-- "color"
-- "background-color"
-- "font-size"
-- "font-family"
-- "text-align"
-- "border"
-- "margin"
-- "padding"
+- `color`
+- `background-color`
+- `font-size`
+- `font-family`
+- `text-align`
+- `border`
+- `margin`
+- `padding`
 
 5. Practical Activity
 
 We created a simple webpage and applied different colors, fonts, backgrounds, borders, and text styles. We also connected an external CSS file to an HTML document.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, Google Chrome.
 
-Practice: Created "style.css" and linked it with "index.html".
+Practice: Created `style.css` and linked it with `index.html`.
 
 6. Conclusion
 
@@ -309,15 +331,18 @@ We learned how CSS improves the appearance of websites and makes webpages more a
 
 ---
 
-Day 5
+### Day 5
+
 
 26 June 2026
 
-CSS Box Model, Flexbox and Grid
+#### CSS Box Model, Flexbox and Grid
+
 
 On the fifth day, we studied the CSS Box Model and modern layout techniques such as Flexbox and CSS Grid.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand the CSS Box Model.
 2. Learn margin and padding.
@@ -342,12 +367,12 @@ Flexbox is a CSS layout system used to arrange elements in rows or columns.
 
 Important properties:
 
-- "display: flex"
-- "justify-content"
-- "align-items"
-- "flex-direction"
-- "flex-wrap"
-- "gap"
+- `display: flex`
+- `justify-content`
+- `align-items`
+- `flex-direction`
+- `flex-wrap`
+- `gap`
 
 3. CSS Grid
 
@@ -357,7 +382,8 @@ CSS Grid is a two-dimensional layout system that allows developers to arrange el
 
 We created a webpage layout using Flexbox and Grid. We also practiced arranging cards and navigation menus.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, Google Chrome.
 
@@ -369,15 +395,18 @@ We learned how Flexbox and Grid help create organized and responsive webpage lay
 
 ---
 
-Day 6
+### Day 6
+
 
 29 June 2026
 
-Responsive Web Design and Media Queries
+#### Responsive Web Design and Media Queries
+
 
 On the sixth day, we learned responsive web design and how websites adjust their layouts according to different screen sizes.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand responsive web design.
 2. Learn mobile-first design.
@@ -403,7 +432,7 @@ Media queries allow developers to apply different CSS styles depending on screen
 
 Example:
 
-"@media (max-width: 768px)"
+`@media (max-width: 768px)`
 
 This can be used to adjust webpage layouts for smaller screens.
 
@@ -421,7 +450,8 @@ Common responsive units include:
 
 We created a responsive webpage and tested it using different screen sizes in Google Chrome Developer Tools.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, Chrome Developer Tools.
 
@@ -433,7 +463,8 @@ We understood the importance of responsive design in developing websites that wo
 
 ---
 
-Day 7
+### Day 7
+
 
 30 June 2026
 
@@ -441,7 +472,8 @@ Introduction to JavaScript
 
 On the seventh day, we were introduced to JavaScript and its role in making websites interactive and dynamic.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand JavaScript.
 2. Learn variables and data types.
@@ -459,9 +491,9 @@ Variables are used to store information.
 
 JavaScript provides three main ways to declare variables:
 
-- "var"
-- "let"
-- "const"
+- `var`
+- `let`
+- `const`
 
 3. Data Types
 
@@ -493,20 +525,21 @@ Conditional statements help programs make decisions.
 
 Examples:
 
-- "if"
-- "else"
-- "else if"
-- "switch"
+- `if`
+- `else`
+- `else if`
+- `switch`
 
 6. Practical Activity
 
 We created basic JavaScript programs to perform arithmetic operations, check even and odd numbers, and compare values.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, Google Chrome.
 
-Commands/Practice: "console.log()", "typeof", "let", "const", and conditional statements.
+Commands/Practice: `console.log()`, `typeof`, `let`, `const`, and conditional statements.
 
 7. Conclusion
 
@@ -514,7 +547,8 @@ We learned the fundamentals of JavaScript and understood how it adds interactivi
 
 ---
 
-Day 8
+### Day 8
+
 
 1 July 2026
 
@@ -522,7 +556,8 @@ JavaScript Loops, Functions and Arrays
 
 On the eighth day, we studied loops, functions, and arrays in JavaScript. These concepts help developers write reusable and efficient programs.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand loops.
 2. Learn JavaScript functions.
@@ -536,11 +571,11 @@ Loops are used to execute a block of code repeatedly.
 
 Types of loops:
 
-- "for"
-- "while"
-- "do-while"
-- "for...of"
-- "for...in"
+- `for`
+- `while`
+- `do-while`
+- `for...of`
+- `for...in`
 
 2. Functions
 
@@ -558,24 +593,25 @@ An array is used to store multiple values in a single variable.
 
 Example:
 
-"let books = ["HTML", "CSS", "JavaScript"];"
+`let books = [`HTML`, `CSS`, `JavaScript`];`
 
 4. Important Array Methods
 
-- "push()"
-- "pop()"
-- "shift()"
-- "unshift()"
-- "map()"
-- "filter()"
-- "find()"
-- "forEach()"
+- `push()`
+- `pop()`
+- `shift()`
+- `unshift()`
+- `map()`
+- `filter()`
+- `find()`
+- `forEach()`
 
 5. Practical Activity
 
 We created programs using loops and functions. We also practiced storing and displaying a list of book names using arrays.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, Google Chrome.
 
@@ -587,7 +623,8 @@ We learned how loops, functions, and arrays help organize code and perform repet
 
 ---
 
-Day 9
+### Day 9
+
 
 2 July 2026
 
@@ -595,7 +632,8 @@ JavaScript Objects, DOM and Events
 
 On the ninth day, we studied JavaScript objects, Document Object Model (DOM), and event handling.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand JavaScript objects.
 2. Learn the DOM.
@@ -609,7 +647,7 @@ Objects store information in key-value pairs.
 
 Example:
 
-"let book = { title: "Web Development", author: "John" };"
+`let book = { title: `Web Development`, author: `John` };`
 
 2. What is DOM?
 
@@ -619,11 +657,11 @@ DOM stands for Document Object Model. It represents an HTML document as a tree o
 
 Common DOM methods include:
 
-- "getElementById()"
-- "querySelector()"
-- "querySelectorAll()"
-- "createElement()"
-- "appendChild()"
+- `getElementById()`
+- `querySelector()`
+- `querySelectorAll()`
+- `createElement()`
+- `appendChild()`
 
 4. JavaScript Events
 
@@ -641,7 +679,8 @@ Examples:
 
 We created an interactive webpage where clicking a button changed text and modified HTML elements using JavaScript.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, Google Chrome.
 
@@ -653,7 +692,8 @@ The session helped us understand how JavaScript interacts with HTML elements and
 
 ---
 
-Day 10
+### Day 10
+
 
 3 July 2026
 
@@ -661,7 +701,8 @@ Advanced JavaScript and ES6 Features
 
 On the tenth day, we studied modern JavaScript features introduced in ECMAScript 6 (ES6). These features make JavaScript code cleaner and easier to maintain.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand ES6.
 2. Learn arrow functions.
@@ -689,7 +730,7 @@ Allows values to be extracted from arrays and objects.
 
 D. Spread Operator
 
-Uses "..." to expand elements of arrays or objects.
+Uses `...` to expand elements of arrays or objects.
 
 E. Rest Operator
 
@@ -709,7 +750,8 @@ Promise states:
 
 We practiced arrow functions, destructuring, template literals, and promises using simple JavaScript examples.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, Google Chrome.
 
@@ -721,7 +763,8 @@ We learned modern JavaScript features and understood how they improve code reada
 
 ---
 
-Day 11
+### Day 11
+
 
 6 July 2026
 
@@ -729,7 +772,8 @@ Introduction to React.js
 
 On the eleventh day, we were introduced to React.js and its role in frontend development. React is widely used to build interactive user interfaces.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand React.js.
 2. Learn the features of React.
@@ -766,17 +810,18 @@ Types:
 
 We created a basic React application and displayed headings, paragraphs, and buttons using functional components.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, Node.js, npm, React.js.
 
 Commands/Practice:
 
-- "node --version"
-- "npm --version"
-- "npm create vite@latest"
-- "npm install"
-- "npm run dev"
+- `node --version`
+- `npm --version`
+- `npm create vite@latest`
+- `npm install`
+- `npm run dev`
 
 6. Conclusion
 
@@ -784,7 +829,8 @@ We learned the basics of React.js and understood how components are used to buil
 
 ---
 
-Day 12
+### Day 12
+
 
 7 July 2026
 
@@ -792,7 +838,8 @@ React Components, Props and JSX
 
 On the twelfth day, we studied React components, props, and JSX in detail. These concepts help developers create reusable and organized frontend applications.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand functional components.
 2. Learn JSX syntax.
@@ -822,7 +869,8 @@ For example, a book card component can display different book titles and authors
 
 We created reusable components for a sample book listing page. Each component displayed book information using props.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: React.js, Visual Studio Code, Google Chrome.
 
@@ -834,7 +882,8 @@ We understood how React components and props help create reusable and maintainab
 
 ---
 
-Day 13
+### Day 13
+
 
 8 July 2026
 
@@ -842,7 +891,8 @@ React State and Event Handling
 
 On the thirteenth day, we learned about state management and event handling in React. These concepts allow applications to respond to user interactions.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand React state.
 2. Learn the useState hook.
@@ -856,11 +906,11 @@ State is information maintained by a React component that can change over time.
 
 2. useState Hook
 
-The "useState()" hook allows functional components to manage state.
+The `useState()` hook allows functional components to manage state.
 
 Example:
 
-"const [count, setCount] = useState(0);"
+`const [count, setCount] = useState(0);`
 
 3. Event Handling
 
@@ -879,11 +929,12 @@ When state changes, React updates the user interface where necessary.
 
 We created a counter application and a simple form using the useState hook. We also practiced handling button clicks and input changes.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: React.js, Visual Studio Code, Chrome.
 
-Practice: "useState()", event handlers, and controlled input fields.
+Practice: `useState()`, event handlers, and controlled input fields.
 
 6. Conclusion
 
@@ -891,7 +942,8 @@ We learned how React state and event handling make web applications interactive 
 
 ---
 
-Day 14
+### Day 14
+
 
 9 July 2026
 
@@ -899,7 +951,8 @@ React Hooks and Component Lifecycle
 
 On the fourteenth day, we studied React Hooks and component lifecycle concepts. Hooks allow functional components to use state and other React features.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand React Hooks.
 2. Learn useEffect.
@@ -933,11 +986,12 @@ The useEffect hook can run when a component mounts, when specified dependencies 
 
 We created a component that displayed information when the page loaded. We also practiced using useEffect with a dependency array.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: React.js, Visual Studio Code, Chrome.
 
-Practice: "useEffect()", "useState()", and component lifecycle concepts.
+Practice: `useEffect()`, `useState()`, and component lifecycle concepts.
 
 5. Conclusion
 
@@ -945,7 +999,8 @@ We learned how React Hooks help manage component state and perform side effects 
 
 ---
 
-Day 15
+### Day 15
+
 
 10 July 2026
 
@@ -953,7 +1008,8 @@ React Routing and Navigation
 
 On the fifteenth day, we learned React routing and navigation. Routing allows users to move between different pages of a single-page application without reloading the entire website.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand client-side routing.
 2. Learn React Router.
@@ -987,11 +1043,12 @@ Route parameters allow dynamic information to be passed through URLs.
 
 We created a sample application with Home, About, and Contact pages. We connected these pages using React Router.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: React.js, React Router, Visual Studio Code.
 
-Commands/Practice: "npm install react-router-dom"
+Commands/Practice: `npm install react-router-dom`
 
 6. Conclusion
 
@@ -999,7 +1056,8 @@ We learned how routing helps create multi-page experiences within React single-p
 
 ---
 
-Day 16
+### Day 16
+
 
 13 July 2026
 
@@ -1007,7 +1065,8 @@ React Forms and Form Validation
 
 On the sixteenth day, we studied forms and form validation in React. Forms are important for collecting user information such as login details, registration information, and search queries.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand React forms.
 2. Learn controlled components.
@@ -1036,13 +1095,14 @@ Examples:
 
 4. Form Submission
 
-The "onSubmit" event is used to handle form submission.
+The `onSubmit` event is used to handle form submission.
 
 5. Practical Activity
 
 We created a registration form with name, email, and password fields. We applied validation rules to prevent empty or incorrect input.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: React.js, Visual Studio Code, Google Chrome.
 
@@ -1054,7 +1114,8 @@ We learned how React forms collect user information and how validation improves 
 
 ---
 
-Day 17
+### Day 17
+
 
 14 July 2026
 
@@ -1062,7 +1123,8 @@ Introduction to Node.js
 
 On the seventeenth day, we were introduced to Node.js and its role in backend development. Node.js allows JavaScript to run outside a web browser.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand Node.js.
 2. Learn its features.
@@ -1102,16 +1164,17 @@ Types:
 
 We created a basic Node.js application and used the console to display messages. We also explored built-in modules.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Node.js, npm, Visual Studio Code.
 
 Commands/Practice:
 
-- "node --version"
-- "npm --version"
-- "node app.js"
-- "npm init -y"
+- `node --version`
+- `npm --version`
+- `node app.js`
+- `npm init -y`
 
 6. Conclusion
 
@@ -1119,7 +1182,8 @@ We understood how Node.js supports backend development and allows JavaScript to 
 
 ---
 
-Day 18
+### Day 18
+
 
 15 July 2026
 
@@ -1127,7 +1191,8 @@ Introduction to Express.js and Backend Development
 
 On the eighteenth day, we learned Express.js, a backend framework used with Node.js to develop web servers and APIs.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand Express.js.
 2. Learn server creation.
@@ -1167,22 +1232,23 @@ Middleware functions execute during the request-response cycle.
 
 Examples:
 
-- "express.json()"
-- "express.urlencoded()"
+- `express.json()`
+- `express.urlencoded()`
 - Custom middleware.
 
 6. Practical Activity
 
 We created a basic Express server and developed simple routes to display messages in the browser.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Node.js, Express.js, Visual Studio Code, Postman.
 
 Commands/Practice:
 
-- "npm install express"
-- "node server.js"
+- `npm install express`
+- `node server.js`
 
 7. Conclusion
 
@@ -1190,7 +1256,8 @@ We learned how Express.js simplifies backend development and helps create server
 
 ---
 
-Day 19
+### Day 19
+
 
 16 July 2026
 
@@ -1198,7 +1265,8 @@ REST APIs and HTTP Methods
 
 On the nineteenth day, we studied REST APIs and their role in communication between frontend and backend applications.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand APIs.
 2. Learn REST architecture.
@@ -1216,12 +1284,12 @@ REST stands for Representational State Transfer. It is an architectural style us
 
 3. HTTP Methods
 
-Method| Purpose
-GET| Retrieve data
-POST| Create data
-PUT| Update data
-PATCH| Partially update data
-DELETE| Delete data
+| Method | Purpose |
+| GET | Retrieve data |
+| POST | Create data |
+| PUT | Update data |
+| PATCH | Partially update data |
+| DELETE | Delete data |
 
 4. API Endpoints
 
@@ -1229,9 +1297,9 @@ An endpoint is a specific URL through which an API provides access to a particul
 
 Examples:
 
-- "/api/books"
-- "/api/users"
-- "/api/categories"
+- `/api/books`
+- `/api/users`
+- `/api/categories`
 
 5. Status Codes
 
@@ -1249,7 +1317,8 @@ Common HTTP status codes:
 
 We created sample REST API routes using Express.js and tested GET and POST requests using Postman.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Express.js, Node.js, Postman.
 
@@ -1261,7 +1330,8 @@ We learned how APIs connect frontend and backend applications and how HTTP metho
 
 ---
 
-Day 20
+### Day 20
+
 
 17 July 2026
 
@@ -1269,7 +1339,8 @@ Middleware, Error Handling and Backend Structure
 
 On the twentieth day, we studied middleware, error handling, and backend project organization in Express.js.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand middleware.
 2. Learn request processing.
@@ -1304,18 +1375,19 @@ Common practices:
 
 A backend application may contain:
 
-- "controllers"
-- "routes"
-- "models"
-- "middleware"
-- "config"
-- "server.js"
+- `controllers`
+- `routes`
+- `models`
+- `middleware`
+- `config`
+- `server.js`
 
 5. Practical Activity
 
 We organized a sample Express application into separate routes and controllers. We also practiced handling errors and returning appropriate responses.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Node.js, Express.js, Visual Studio Code, Postman.
 
@@ -1327,7 +1399,8 @@ We learned how proper backend structure and error handling make applications eas
 
 ---
 
-Day 21
+### Day 21
+
 
 20 July 2026
 
@@ -1335,7 +1408,8 @@ Introduction to MongoDB Database
 
 On the twenty-first day, we were introduced to MongoDB and its importance in storing and managing application data.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand databases.
 2. Learn MongoDB.
@@ -1370,7 +1444,8 @@ NoSQL databases provide flexible ways to store and manage data without requiring
 
 We explored MongoDB and studied how information is stored in databases, collections, and documents.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: MongoDB, MongoDB Compass, MongoDB Atlas.
 
@@ -1382,7 +1457,8 @@ We learned the basic structure of MongoDB and understood how it stores applicati
 
 ---
 
-Day 22
+### Day 22
+
 
 21 July 2026
 
@@ -1390,7 +1466,8 @@ MongoDB CRUD Operations
 
 On the twenty-second day, we studied CRUD operations in MongoDB. CRUD represents Create, Read, Update, and Delete, which are the basic operations used to manage database records.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand CRUD operations.
 2. Learn document insertion.
@@ -1404,8 +1481,8 @@ The insert operation is used to add new documents to a collection.
 
 Examples:
 
-- "insertOne()"
-- "insertMany()"
+- `insertOne()`
+- `insertMany()`
 
 2. Read Operation
 
@@ -1413,8 +1490,8 @@ The find operation retrieves documents from a collection.
 
 Examples:
 
-- "find()"
-- "findOne()"
+- `find()`
+- `findOne()`
 
 3. Update Operation
 
@@ -1422,8 +1499,8 @@ Update operations modify existing documents.
 
 Examples:
 
-- "updateOne()"
-- "updateMany()"
+- `updateOne()`
+- `updateMany()`
 
 4. Delete Operation
 
@@ -1431,18 +1508,19 @@ Delete operations remove documents.
 
 Examples:
 
-- "deleteOne()"
-- "deleteMany()"
+- `deleteOne()`
+- `deleteMany()`
 
 5. Practical Activity
 
 We created a sample books collection and practiced inserting, retrieving, updating, and deleting records.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: MongoDB Compass, MongoDB Shell.
 
-Commands/Practice: "insertOne()", "find()", "updateOne()", and "deleteOne()".
+Commands/Practice: `insertOne()`, `find()`, `updateOne()`, and `deleteOne()`.
 
 6. Conclusion
 
@@ -1450,7 +1528,8 @@ We learned how MongoDB CRUD operations help manage information efficiently.
 
 ---
 
-Day 23
+### Day 23
+
 
 22 July 2026
 
@@ -1458,7 +1537,8 @@ Mongoose and Database Connectivity
 
 On the twenty-third day, we studied Mongoose and its use in connecting Node.js applications with MongoDB.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand Mongoose.
 2. Learn database connectivity.
@@ -1482,17 +1562,18 @@ A model is created from a schema and provides methods to interact with a MongoDB
 
 4. Database Connection
 
-Mongoose provides "mongoose.connect()" to establish a connection with MongoDB.
+Mongoose provides `mongoose.connect()` to establish a connection with MongoDB.
 
 5. Practical Activity
 
 We created a sample Book schema with fields such as title, author, category, and quantity. We also connected a Node.js application to MongoDB.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: MongoDB, Mongoose, Node.js, Visual Studio Code.
 
-Commands/Practice: "npm install mongoose" and "mongoose.connect()".
+Commands/Practice: `npm install mongoose` and `mongoose.connect()`.
 
 6. Conclusion
 
@@ -1500,7 +1581,8 @@ We learned how Mongoose simplifies database connectivity and provides structured
 
 ---
 
-Day 24
+### Day 24
+
 
 23 July 2026
 
@@ -1508,7 +1590,8 @@ MongoDB Relationships and Data Validation
 
 On the twenty-fourth day, we studied relationships between database records and data validation using MongoDB and Mongoose.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand database relationships.
 2. Learn references between documents.
@@ -1532,7 +1615,7 @@ MongoDB uses ObjectId values to uniquely identify documents.
 
 3. Referencing Documents
 
-Mongoose supports references between documents using the "ref" property.
+Mongoose supports references between documents using the `ref` property.
 
 4. Data Validation
 
@@ -1550,11 +1633,12 @@ Examples:
 
 We created sample relationships between users and books. We also practiced Mongoose validation rules for database fields.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: MongoDB Compass, Mongoose, Node.js.
 
-Practice: ObjectId, references, "required", "unique", and field validation.
+Practice: ObjectId, references, `required`, `unique`, and field validation.
 
 6. Conclusion
 
@@ -1562,7 +1646,8 @@ We understood how database relationships and validation help maintain accurate a
 
 ---
 
-Day 25
+### Day 25
+
 
 24 July 2026
 
@@ -1570,7 +1655,8 @@ MERN Stack Integration
 
 On the twenty-fifth day, we studied how MongoDB, Express.js, React.js, and Node.js work together to develop complete full-stack applications.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand MERN architecture.
 2. Learn frontend-backend communication.
@@ -1614,7 +1700,8 @@ Common methods:
 
 We created a sample React application and connected it with an Express backend. We practiced sending requests and displaying the received data.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: React.js, Node.js, Express.js, MongoDB, Postman, Visual Studio Code.
 
@@ -1626,7 +1713,8 @@ We learned how all four MERN technologies work together to develop complete web 
 
 ---
 
-Day 26
+### Day 26
+
 
 27 July 2026
 
@@ -1634,7 +1722,8 @@ Authentication and Authorization in MERN
 
 On the twenty-sixth day, we studied authentication and authorization in full-stack applications. These concepts help protect user accounts and restrict access to authorized users.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand authentication.
 2. Learn authorization.
@@ -1670,11 +1759,12 @@ Protected routes restrict access to selected pages or API endpoints based on aut
 
 We studied a sample registration and login workflow. We also discussed password hashing, token-based authentication, and protected routes.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Node.js, Express.js, React.js, MongoDB.
 
-Commands/Practice: "npm install bcryptjs jsonwebtoken".
+Commands/Practice: `npm install bcryptjs jsonwebtoken`.
 
 7. Conclusion
 
@@ -1682,7 +1772,8 @@ We understood the importance of authentication and authorization in developing s
 
 ---
 
-Day 27
+### Day 27
+
 
 28 July 2026
 
@@ -1690,7 +1781,8 @@ Testing, Debugging and Deployment Fundamentals
 
 On the twenty-seventh day, we learned the basics of testing, debugging, and deployment of MERN Stack applications.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand software testing.
 2. Learn debugging techniques.
@@ -1740,11 +1832,12 @@ Common platforms include:
 
 We tested sample frontend components and backend API endpoints. We also discussed common errors and ways to debug them.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Postman, Visual Studio Code, Chrome Developer Tools, Git, GitHub.
 
-Commands/Practice: "npm run dev", "npm start", "git init", "git add", and "git commit".
+Commands/Practice: `npm run dev`, `npm start`, `git init`, `git add`, and `git commit`.
 
 7. Conclusion
 
@@ -1752,9 +1845,11 @@ The session helped us understand software testing, debugging, and deployment, co
 
 ---
 
-PART 2: PROJECT DEVELOPMENT
+## Part 2: Project Development
 
-Day 28
+
+### Day 28
+
 
 29 July 2026
 
@@ -1762,7 +1857,8 @@ Library Management System – Project Introduction and Planning
 
 On the twenty-eighth day, we started working on our major project, titled Library Management System using the MERN Stack. The purpose of this project was to develop a web-based application that simplifies library operations and helps manage books and library records digitally.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Understand the project requirements.
 2. Identify the main modules of the Library Management System.
@@ -1843,7 +1939,8 @@ React.js → Express.js → Node.js → MongoDB.
 
 We discussed the project requirements, identified the main modules, and planned the database structure and frontend interface.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: Visual Studio Code, React.js, Node.js, MongoDB, GitHub.
 
@@ -1855,7 +1952,8 @@ The session helped us understand the requirements and architecture of the Librar
 
 ---
 
-Day 29
+### Day 29
+
 
 30 July 2026
 
@@ -1863,7 +1961,8 @@ Library Management System – Development and Implementation
 
 On the twenty-ninth day, we worked on the development and implementation of the Library Management System. We focused on connecting the frontend, backend, and database to create a functional web application.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Develop the project frontend.
 2. Implement backend functionality.
@@ -1920,17 +2019,18 @@ We worked on the main project modules and tested the communication between React
 
 We also checked whether book information was correctly stored and displayed in the application.
 
-Tools and Technologies Practiced
+#### Tools and Technologies Practiced
+
 
 Tools: React.js, Node.js, Express.js, MongoDB, Mongoose, Visual Studio Code, Postman.
 
 Commands/Practice:
 
-- "npm install"
-- "npm run dev"
-- "npm start"
-- "npm install mongoose"
-- "npm install express"
+- `npm install`
+- `npm run dev`
+- `npm start`
+- `npm install mongoose`
+- `npm install express`
 
 7. Conclusion
 
@@ -1938,7 +2038,8 @@ The session helped us understand the practical implementation of a full-stack ME
 
 ---
 
-Day 30
+### Day 30
+
 
 31 July 2026
 
@@ -1946,7 +2047,8 @@ Library Management System – Testing, Final Review and Conclusion
 
 On the thirtieth and final day of the training program, we completed the project review and tested the major functionalities of the Library Management System. We also revised the MERN Stack concepts learned throughout the training.
 
-Learning Objectives
+#### Learning Objectives
+
 
 1. Test the Library Management System.
 2. Identify and correct errors.
