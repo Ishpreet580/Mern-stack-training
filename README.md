@@ -1,4 +1,3 @@
-# Mern-stack-training
 MERN STACK INDUSTRIAL TRAINING DAILY DIARY – 2026
 
 Training Duration: 22 June 2026 – 31 July 2026
